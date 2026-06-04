@@ -1,0 +1,1 @@
+Este proyecto controla usando las Meta Quest, un coche que tiene una raspberrypi con Freenove. Las Meta mueven el coche de hacia adelante y hacia atrás con el joystick izquierdo, con el derecho gira el coche, con los gatillos gira la cámara y con el botón A activa el Buzzer.
